@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Travel Blog | Top Planners Zambia</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* NAVBAR */
+header {
+    background: black;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: gold;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li {
+    margin: 0 10px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+nav ul li a:hover {
+    color: gold;
+}
+
+/* HERO */
+.hero {
+    height: 60vh;
+    background: url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee') center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 50px;
+}
+
+/* SECTION */
+.section {
+    padding: 60px 40px;
+    text-align: center;
+}
+
+/* CATEGORIES */
+.categories {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.categories button {
+    padding: 10px 20px;
+    border: none;
+    background: gold;
+    cursor: pointer;
+}
+
+.categories button:hover {
+    background: black;
+    color: gold;
+}
+
+/* GRID */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+}
+
+/* CARD */
+.card {
+    background: #f9f9f9;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: 0.4s;
+    text-align: left;
+}
+
+.card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.card:hover {
+    transform: scale(1.03);
+}
+
+.card-content {
+    padding: 20px;
+}
+
+/* BUTTON */
+.btn {
+    background: gold;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.btn:hover {
+    background: black;
+    color: gold;
+}
+
+/* FOOTER */
+footer {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+<div class="logo">Top Planners</div>
+<nav>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="destinations.html">Destinations</a></li>
+<li><a href="flights.html">Flights</a></li>
+<li><a href="hotels.html">Hotels</a></li>
+<li><a href="packages.html">Tour Packages</a></li>
+<li><a href="safaris.html">Safaris</a></li>
+<li><a href="services.html">Services</a></li>
+<li><a href="blog.html">Blog</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+</nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+<div>
+<h1>Travel Insights & Safari Stories</h1>
+<p>Discover Zambia through expert travel guides and experiences</p>
+</div>
+</section>
+
+<!-- INTRO -->
+<section class="section">
+<h2>Latest Travel Articles</h2>
+<p>
+Stay updated with expert travel tips, destination guides, safari experiences, and insider stories from across Zambia and beyond.
+</p>
+</section>
+
+<!-- CATEGORIES -->
+<div class="categories">
+<button>All</button>
+<button>Safaris</button>
+<button>Destinations</button>
+<button>Travel Tips</button>
+</div>
+
+<!-- BLOG POSTS -->
+<section class="section">
+<div class="grid">
+
+<!-- POST 1 -->
+<div class="card">
+<img src="https://images.unsplash.com/photo-1516426122078-c23e76319801">
+<div class="card-content">
+<h3>Top 10 Safari Experiences in Zambia</h3>
+<p>
+Explore the best safari destinations including South Luangwa, Kafue, and Lower Zambezi with expert insights.
+</p>
+<button class="btn">Read More</button>
+</div>
+</div>
+
+<!-- POST 2 -->
+<div class="card">
+<img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee">
+<div class="card-content">
+<h3>Victoria Falls Travel Guide 2026</h3>
+<p>
+Everything you need to know about visiting one of the Seven Natural Wonders of the World.
+</p>
+<button class="btn">Read More</button>
+</div>
+</div>
+
+<!-- POST 3 -->
+<div class="card">
+<img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e">
+<div class="card-content">
+<h3>Luxury Safari Lodges in Zambia</h3>
+<p>
+Discover the most exclusive lodges offering world-class comfort in the heart of the wild.
+</p>
+<button class="btn">Read More</button>
+</div>
+</div>
+
+<!-- POST 4 -->
+<div class="card">
+<img src="https://images.unsplash.com/photo-1526779259212-939e64788e3c">
+<div class="card-content">
+<h3>How to Plan a Perfect Zambia Trip</h3>
+<p>
+A complete guide on flights, hotels, safaris, and budgeting your dream holiday.
+</p>
+<button class="btn">Read More</button>
+</div>
+</div>
+
+</div>
+</section>
+
+<!-- CTA -->
+<section class="section" style="background:black;color:white;">
+<h2>Want a Custom Travel Plan?</h2>
+<p>Let our experts design your perfect Zambia experience.</p>
+<button class="btn" onclick="location.href='contact.html'">Contact Us</button>
+</section>
+
+<!-- FOOTER -->
+<footer>
+<p>© 2026 Top Planners Tours & Travel Zambia</p>
+</footer>
+
+</body>
+</html>

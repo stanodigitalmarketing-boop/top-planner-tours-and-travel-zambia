@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Safaris | Top Planners Zambia</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* NAVBAR */
+header {
+    background: black;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: gold;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li {
+    margin: 0 10px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+nav ul li a:hover {
+    color: gold;
+}
+
+/* HERO */
+.hero {
+    height: 75vh;
+    background: url('https://images.unsplash.com/photo-1516426122078-c23e76319801') center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 55px;
+}
+
+/* SECTION */
+.section {
+    padding: 60px 40px;
+}
+
+.section h2 {
+    text-align: center;
+}
+
+/* GRID */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+}
+
+/* CARD */
+.card {
+    background: #f9f9f9;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: 0.4s;
+}
+
+.card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.card-content {
+    padding: 20px;
+}
+
+.price {
+    color: gold;
+    font-weight: bold;
+}
+
+/* BUTTON */
+.btn {
+    background: gold;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.btn:hover {
+    background: black;
+    color: gold;
+}
+
+/* CTA */
+.cta {
+    background: black;
+    color: white;
+    text-align: center;
+    padding: 60px;
+}
+
+/* FOOTER */
+footer {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+<div class="logo">Top Planners</div>
+<nav>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="destinations.html">Destinations</a></li>
+<li><a href="flights.html">Flights</a></li>
+<li><a href="hotels.html">Hotels</a></li>
+<li><a href="packages.html">Tour Packages</a></li>
+<li><a href="safaris.html">Safaris</a></li>
+<li><a href="membership.html">Membership</a></li>
+<li><a href="services.html">Services</a></li>
+<li><a href="blog.html">Blog</a></li>
+<li><a href="contact.html">Contact</a></li>
+<li><a href="signin.html">Sign In</a></li>
+<li><a href="signup.html">Sign Up</a></li>
+</ul>
+</nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+<div>
+<h1>Authentic African Safari Experiences</h1>
+<p>Discover Zambia’s wildlife in its purest form</p>
+<button class="btn" onclick="location.href='packages.html'">Explore Packages</button>
+</div>
+</section>
+
+<!-- INTRO -->
+<section class="section">
+<h2>Experience Zambia’s Wild Beauty</h2>
+<p>
+Zambia is one of Africa’s top safari destinations, offering raw, untouched wilderness and intimate wildlife encounters. At Top Planners Tours & Travel, we bring you closer to nature through expertly guided safaris designed for both adventure and luxury.
+</p>
+
+<p>
+From the vast plains of South Luangwa to the riverbanks of the Lower Zambezi, every safari is crafted to deliver unforgettable moments — from lion sightings at sunrise to elephants crossing your path at sunset.
+</p>
+</section>
+
+<!-- SAFARI TYPES -->
+<section class="section">
+<h2>Our Safari Experiences</h2>
+
+<div class="grid">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1508672019048-805c876b67e2">
+<div class="card-content">
+<h3>Game Drives</h3>
+<p>Explore national parks in 4x4 vehicles guided by professional experts.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1501706362039-c6e80948bb1a">
+<div class="card-content">
+<h3>Walking Safaris</h3>
+<p>Get up close with nature on foot — Zambia’s signature safari experience.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e">
+<div class="card-content">
+<h3>Canoe Safaris</h3>
+<p>Paddle along the Zambezi River while spotting wildlife from the water.</p>
+</div>
+</div>
+
+</div>
+</section>
+
+<!-- PACKAGES -->
+<section class="section">
+<h2>Featured Safari Packages</h2>
+
+<div class="grid">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1516426122078-c23e76319801">
+<div class="card-content">
+<h3>South Luangwa Luxury Safari (5 Days)</h3>
+<p>Enjoy game drives, walking safaris, and luxury bush lodges.</p>
+<p class="price">$1,500 per person</p>
+<button class="btn" onclick="location.href='contact.html'">Book Safari</button>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1526779259212-939e64788e3c">
+<div class="card-content">
+<h3>Kafue Exclusive Safari (6 Days)</h3>
+<p>Explore remote wilderness with private guides and premium camps.</p>
+<p class="price">$1,800 per person</p>
+<button class="btn" onclick="location.href='contact.html'">Book Safari</button>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e">
+<div class="card-content">
+<h3>Lower Zambezi River Safari (4 Days)</h3>
+<p>Canoe safaris, fishing, and luxury riverside lodges.</p>
+<p class="price">$1,200 per person</p>
+<button class="btn" onclick="location.href='contact.html'">Book Safari</button>
+</div>
+</div>
+
+</div>
+</section>
+
+<!-- CTA -->
+<section class="cta">
+<h2>Start Your Safari Adventure</h2>
+<p>Let us plan a once-in-a-lifetime African safari for you.</p>
+<button class="btn" onclick="location.href='contact.html'">Contact Us</button>
+</section>
+
+<!-- FOOTER -->
+<footer>
+<p>© 2026 Top Planners Tours & Travel Zambia</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Destinations | Top Planners Zambia</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* NAVBAR */
+header {
+    background: black;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: gold;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li {
+    margin: 0 10px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav ul li a:hover {
+    color: gold;
+}
+
+/* HERO */
+.hero {
+    height: 70vh;
+    background: url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee') center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 50px;
+}
+
+/* SECTION */
+.section {
+    padding: 60px 40px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    border-radius: 10px;
+    overflow: hidden;
+    background: #f9f9f9;
+    transition: 0.4s;
+}
+
+.card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.btn {
+    background: gold;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.btn:hover {
+    background: black;
+    color: gold;
+}
+
+/* FOOTER */
+footer {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+<div class="logo">Top Planners</div>
+<nav>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="destinations.html">Destinations</a></li>
+<li><a href="flights.html">Flights</a></li>
+<li><a href="hotels.html">Hotels</a></li>
+<li><a href="packages.html">Tour Packages</a></li>
+<li><a href="safaris.html">Safaris</a></li>
+<li><a href="membership.html">Membership</a></li>
+<li><a href="services.html">Services</a></li>
+<li><a href="blog.html">Blog</a></li>
+<li><a href="contact.html">Contact</a></li>
+<li><a href="signin.html">Sign In</a></li>
+<li><a href="signup.html">Sign Up</a></li>
+</ul>
+</nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+<div>
+<h1>Explore Zambia’s Finest Destinations</h1>
+<p>Discover breathtaking landscapes, wildlife, and luxury experiences</p>
+<button class="btn" onclick="location.href='packages.html'">View Packages</button>
+</div>
+</section>
+
+<!-- INTRO -->
+<section class="section">
+<h2>Discover Zambia</h2>
+<p>
+Zambia is one of Africa’s most exclusive and unspoiled travel destinations, offering a perfect blend of adventure, luxury, and natural beauty. At Top Planners Tours & Travel, we curate premium travel experiences that take you deep into the heart of Africa. From world-famous waterfalls to remote safari parks, Zambia delivers unforgettable journeys for every traveler.
+</p>
+</section>
+
+<!-- DESTINATIONS GRID -->
+<section class="section">
+<h2>Top Luxury Destinations</h2>
+
+<div class="grid">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee">
+<div style="padding:20px;">
+<h3>Victoria Falls</h3>
+<p>
+Known as "The Smoke That Thunders", Victoria Falls is one of the Seven Natural Wonders of the World. Experience helicopter tours, sunset cruises, and luxury lodges overlooking the Zambezi River.
+</p>
+<button class="btn" onclick="location.href='packages.html'">Explore Tours</button>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1516426122078-c23e76319801">
+<div style="padding:20px;">
+<h3>South Luangwa National Park</h3>
+<p>
+Famous for walking safaris, South Luangwa offers some of Africa’s richest wildlife encounters including lions, elephants, and leopards in their natural habitat.
+</p>
+<button class="btn" onclick="location.href='safaris.html'">View Safaris</button>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e">
+<div style="padding:20px;">
+<h3>Lower Zambezi</h3>
+<p>
+Enjoy luxury riverfront lodges, canoe safaris, and fishing adventures in one of Zambia’s most scenic and exclusive destinations.
+</p>
+<button class="btn" onclick="location.href='hotels.html'">Find Hotels</button>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1526779259212-939e64788e3c">
+<div style="padding:20px;">
+<h3>Kafue National Park</h3>
+<p>
+One of Africa’s largest parks offering untouched wilderness, rare wildlife, and private luxury safari experiences away from crowds.
+</p>
+<button class="btn" onclick="location.href='packages.html'">Discover More</button>
+</div>
+</div>
+
+</div>
+</section>
+
+<!-- CTA -->
+<section class="section" style="background:black;color:white;text-align:center;">
+<h2>Start Your Luxury Journey Today</h2>
+<p>Let us design a personalized Zambia experience just for you.</p>
+<button class="btn" onclick="location.href='contact.html'">Contact Us</button>
+</section>
+
+<!-- FOOTER -->
+<footer>
+<p>© 2026 Top Planners Tours & Travel Zambia</p>
+</footer>
+
+</body>
+</html>

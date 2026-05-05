@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hotels & Accommodations | Top Planners Zambia</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* NAVBAR */
+header {
+    background: black;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: gold;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li {
+    margin: 0 10px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+nav ul li a:hover {
+    color: gold;
+}
+
+/* HERO */
+.hero {
+    height: 70vh;
+    background: url('https://images.unsplash.com/photo-1566073771259-6a8506099945') center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-align: center;
+}
+
+/* SEARCH BOX */
+.search-box {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    margin-top: -80px;
+    width: 80%;
+    margin-left: auto;
+    margin-right: auto;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+.search-box input, .search-box select {
+    padding: 10px;
+    margin: 10px;
+    width: 180px;
+}
+
+/* SECTION */
+.section {
+    padding: 60px 40px;
+    text-align: center;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: #f9f9f9;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: 0.4s;
+}
+
+.card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.card-content {
+    padding: 20px;
+}
+
+.btn {
+    background: gold;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background: black;
+    color: gold;
+}
+
+/* FOOTER */
+footer {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+<div class="logo">Top Planners</div>
+<nav>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="destinations.html">Destinations</a></li>
+<li><a href="flights.html">Flights</a></li>
+<li><a href="hotels.html">Hotels</a></li>
+<li><a href="packages.html">Tour Packages</a></li>
+<li><a href="safaris.html">Safaris</a></li>
+<li><a href="membership.html">Membership</a></li>
+<li><a href="services.html">Services</a></li>
+<li><a href="blog.html">Blog</a></li>
+<li><a href="contact.html">Contact</a></li>
+<li><a href="signin.html">Sign In</a></li>
+<li><a href="signup.html">Sign Up</a></li>
+</ul>
+</nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+<div>
+<h1>Luxury Hotels & Safari Lodges</h1>
+<p>Experience world-class comfort across Zambia</p>
+</div>
+</section>
+
+<!-- SEARCH -->
+<div class="search-box">
+<h2>Find Your Perfect Stay</h2>
+
+<input type="text" placeholder="Destination (e.g Livingstone)">
+<input type="date">
+<input type="date">
+<select>
+<option>1 Guest</option>
+<option>2 Guests</option>
+<option>Family</option>
+</select>
+
+<br>
+<button class="btn" onclick="alert('Hotel search coming soon')">Search Hotels</button>
+</div>
+
+<!-- CONTENT -->
+<section class="section">
+<h2>Premium Accommodation in Zambia</h2>
+
+<p>
+Top Planners Tours & Travel Zambia offers carefully selected luxury hotels, safari lodges, and exclusive resorts designed to provide unmatched comfort and unforgettable experiences. Whether you prefer a riverside lodge in the Lower Zambezi or a five-star hotel near Victoria Falls, we ensure every stay exceeds expectations.
+</p>
+
+<p>
+Our accommodations combine modern elegance with authentic African charm, featuring spacious suites, fine dining, spa services, and breathtaking views of nature.
+</p>
+
+</section>
+
+<!-- HOTELS GRID -->
+<section class="section">
+<h2>Featured Luxury Stays</h2>
+
+<div class="grid">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1501117716987-c8e1ecb210d9">
+<div class="card-content">
+<h3>Victoria Falls Riverside Lodge</h3>
+<p>Enjoy panoramic views, luxury suites, and sunset cruises along the Zambezi River.</p>
+<button class="btn" onclick="location.href='contact.html'">Book Now</button>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4">
+<div class="card-content">
+<h3>South Luangwa Safari Camp</h3>
+<p>Experience wildlife up close with guided safaris and premium bush accommodation.</p>
+<button class="btn" onclick="location.href='safaris.html'">View Safari</button>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1566073771259-6a8506099945">
+<div class="card-content">
+<h3>Lower Zambezi Luxury Resort</h3>
+<p>Relax in high-end lodges offering riverfront views and private experiences.</p>
+<button class="btn" onclick="location.href='packages.html'">View Packages</button>
+</div>
+</div>
+
+</div>
+</section>
+
+<!-- CTA -->
+<section class="section" style="background:black;color:white;">
+<h2>Book Your Dream Stay Today</h2>
+<p>Let us match you with the perfect luxury accommodation in Zambia.</p>
+<button class="btn" onclick="location.href='contact.html'">Contact Us</button>
+</section>
+
+<!-- FOOTER -->
+<footer>
+<p>© 2026 Top Planners Tours & Travel Zambia</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us | Top Planners Zambia</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* NAVBAR */
+header {
+    background: black;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: gold;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li {
+    margin: 0 10px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+nav ul li a:hover {
+    color: gold;
+}
+
+/* HERO */
+.hero {
+    height: 60vh;
+    background: url('https://images.unsplash.com/photo-1521737604893-d14cc237f11d') center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 50px;
+}
+
+/* SECTION */
+.section {
+    padding: 60px 40px;
+    text-align: center;
+}
+
+/* FORM */
+.form-container {
+    max-width: 500px;
+    margin: auto;
+    background: #f9f9f9;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.form-container input,
+.form-container textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+/* BUTTONS */
+.btn {
+    background: gold;
+    padding: 12px 20px;
+    border: none;
+    cursor: pointer;
+    width: 100%;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background: black;
+    color: gold;
+}
+
+/* WHATSAPP BUTTON */
+.whatsapp-btn {
+    display: inline-block;
+    background: #25D366;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+.whatsapp-btn:hover {
+    background: #1ebc57;
+}
+
+/* INFO BOX */
+.info {
+    margin-top: 30px;
+}
+
+/* FOOTER */
+footer {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+<div class="logo">Top Planners</div>
+<nav>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="destinations.html">Destinations</a></li>
+<li><a href="flights.html">Flights</a></li>
+<li><a href="hotels.html">Hotels</a></li>
+<li><a href="packages.html">Tour Packages</a></li>
+<li><a href="safaris.html">Safaris</a></li>
+<li><a href="services.html">Services</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+</nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+<div>
+<h1>Contact Our Travel Experts</h1>
+<p>We respond fast to help you plan your perfect trip</p>
+</div>
+</section>
+
+<!-- CONTACT FORM -->
+<section class="section">
+<h2>Send Us a Message</h2>
+
+<div class="form-container">
+
+<input type="text" id="name" placeholder="Your Name">
+<input type="email" id="email" placeholder="Your Email">
+<input type="text" id="subject" placeholder="Subject">
+
+<textarea id="message" rows="5" placeholder="Your Message"></textarea>
+
+<button onclick="location.href='contact.html'">Book Now</button>
+<!-- WHATSAPP BUTTON -->
+<a class="whatsapp-btn" href="https://wa.me/260771464228" target="_blank">
+Chat on WhatsApp
+</a>
+
+</div>
+
+<!-- CONTACT INFO -->
+<div class="info">
+<h3>Contact Information</h3>
+<p><b>Phone:</b> +260 771 464 228</p>
+<p><b>Email:</b> res.toptravelplanneszambia@gmail.com</p>
+<p><b>Location:</b> Lusaka, Zambia</p>
+</div>
+
+</section>
+
+<!-- MAP PLACEHOLDER -->
+<section class="section">
+<h2>Our Location</h2>
+<p>Google Map can be embedded here for office location.</p>
+</section>
+
+<!-- FOOTER -->
+<footer>
+<p>© 2026 Top Planners Tours & Travel Zambia</p>
+</footer>
+
+<script>
+function sendMessage() {
+    let name = document.getElementById("name").value;
+    let email = document.getElementById("email").value;
+    let subject = document.getElementById("subject").value;
+    let message = document.getElementById("message").value;
+
+    if(name === "" || email === "" || message === "") {
+        alert("Please fill required fields");
+        return;
+    }
+
+    alert("Message sent successfully! We will contact you soon.");
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Services | Top Planners Zambia</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* NAVBAR */
+header {
+    background: black;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: gold;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li {
+    margin: 0 10px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+nav ul li a:hover {
+    color: gold;
+}
+
+/* HERO */
+.hero {
+    height: 70vh;
+    background: url('https://images.unsplash.com/photo-1502920917128-1aa500764cbd') center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 50px;
+}
+
+/* SECTION */
+.section {
+    padding: 60px 40px;
+    text-align: center;
+}
+
+/* GRID */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+}
+
+/* CARD */
+.card {
+    background: #f9f9f9;
+    border-radius: 10px;
+    padding: 25px;
+    transition: 0.4s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+/* BUTTON */
+.btn {
+    background: gold;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.btn:hover {
+    background: black;
+    color: gold;
+}
+
+/* CTA */
+.cta {
+    background: black;
+    color: white;
+    padding: 60px;
+}
+
+/* FOOTER */
+footer {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+<div class="logo">Top Planners</div>
+<nav>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="destinations.html">Destinations</a></li>
+<li><a href="flights.html">Flights</a></li>
+<li><a href="hotels.html">Hotels</a></li>
+<li><a href="packages.html">Tour Packages</a></li>
+<li><a href="safaris.html">Safaris</a></li>
+<li><a href="membership.html">Membership</a></li>
+<li><a href="services.html">Services</a></li>
+<li><a href="blog.html">Blog</a></li>
+<li><a href="contact.html">Contact</a></li>
+<li><a href="signin.html">Sign In</a></li>
+<li><a href="signup.html">Sign Up</a></li>
+</ul>
+</nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+<div>
+<h1>Our Premium Travel Services</h1>
+<p>Designed to deliver comfort, luxury, and unforgettable experiences</p>
+<button class="btn" onclick="location.href='contact.html'">Get Started</button>
+</div>
+</section>
+
+<!-- INTRO -->
+<section class="section">
+<h2>What We Offer</h2>
+<p>
+At Top Planners Tours & Travel Zambia, we provide a full range of high-end travel services tailored to meet the needs of modern travelers. From personalized itineraries to luxury accommodations and seamless flight bookings, our goal is to make every journey effortless and memorable.
+</p>
+</section>
+
+<!-- SERVICES GRID -->
+<section class="section">
+<h2>Our Core Services</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>Flight Booking</h3>
+<p>
+We offer domestic and international flight bookings with competitive pricing, flexible options, and access to major airlines worldwide.
+</p>
+<button class="btn" onclick="location.href='flights.html'">Book Flights</button>
+</div>
+
+<div class="card">
+<h3>Hotel & Accommodation</h3>
+<p>
+Stay in carefully selected luxury hotels, resorts, and safari lodges that offer comfort, elegance, and exceptional service.
+</p>
+<button class="btn" onclick="location.href='hotels.html'">View Hotels</button>
+</div>
+
+<div class="card">
+<h3>Tour Packages</h3>
+<p>
+Choose from a variety of curated travel packages designed to showcase the best of Zambia’s landscapes, culture, and wildlife.
+</p>
+<button class="btn" onclick="location.href='packages.html'">Explore Packages</button>
+</div>
+
+<div class="card">
+<h3>Safari Experiences</h3>
+<p>
+Experience thrilling safaris including game drives, walking safaris, and river adventures guided by experienced professionals.
+</p>
+<button class="btn" onclick="location.href='safaris.html'">View Safaris</button>
+</div>
+
+<div class="card">
+<h3>Custom Travel Planning</h3>
+<p>
+We design personalized travel itineraries based on your preferences, ensuring a unique and unforgettable journey.
+</p>
+<button class="btn" onclick="location.href='contact.html'">Plan Trip</button>
+</div>
+
+<div class="card">
+<h3>VIP Membership</h3>
+<p>
+Join our membership program to enjoy exclusive deals, priority booking, and premium travel benefits.
+</p>
+<button class="btn" onclick="location.href='membership.html'">Join Now</button>
+</div>
+
+</div>
+</section>
+
+<!-- WHY CHOOSE US -->
+<section class="section">
+<h2>Why Choose Top Planners</h2>
+
+<p>
+We combine local expertise with global travel standards to deliver exceptional service. Our team is committed to providing personalized attention, ensuring every detail of your trip is handled professionally.
+</p>
+
+<p>
+With a focus on quality, reliability, and customer satisfaction, we have built a reputation as a trusted travel partner in Zambia.
+</p>
+</section>
+
+<!-- CTA -->
+<section class="cta">
+<h2>Let’s Plan Your Next Journey</h2>
+<p>Contact our travel experts today and start your luxury experience.</p>
+<button class="btn" onclick="location.href='contact.html'">Contact Us</button>
+</section>
+
+<!-- FOOTER -->
+<footer>
+<p>© 2026 Top Planners Tours & Travel Zambia</p>
+</footer>
+
+</body>
+</html>

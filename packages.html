@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tour Packages | Top Planners Zambia</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* NAVBAR */
+header {
+    background: black;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: gold;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li {
+    margin: 0 10px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+nav ul li a:hover {
+    color: gold;
+}
+
+/* HERO */
+.hero {
+    height: 70vh;
+    background: url('https://images.unsplash.com/photo-1501785888041-af3ef285b470') center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 50px;
+}
+
+/* SECTION */
+.section {
+    padding: 60px 40px;
+    text-align: center;
+}
+
+/* GRID */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 25px;
+}
+
+/* CARD */
+.card {
+    background: #f9f9f9;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: 0.4s;
+    text-align: left;
+}
+
+.card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.card-content {
+    padding: 20px;
+}
+
+.price {
+    font-weight: bold;
+    color: gold;
+    font-size: 18px;
+}
+
+/* BUTTON */
+.btn {
+    background: gold;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.btn:hover {
+    background: black;
+    color: gold;
+}
+
+/* FOOTER */
+footer {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+<div class="logo">Top Planners</div>
+<nav>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="destinations.html">Destinations</a></li>
+<li><a href="flights.html">Flights</a></li>
+<li><a href="hotels.html">Hotels</a></li>
+<li><a href="packages.html">Tour Packages</a></li>
+<li><a href="safaris.html">Safaris</a></li>
+<li><a href="membership.html">Membership</a></li>
+<li><a href="services.html">Services</a></li>
+<li><a href="blog.html">Blog</a></li>
+<li><a href="contact.html">Contact</a></li>
+<li><a href="signin.html">Sign In</a></li>
+<li><a href="signup.html">Sign Up</a></li>
+</ul>
+</nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+<div>
+<h1>Exclusive Zambia Tour Packages</h1>
+<p>Luxury journeys designed for unforgettable experiences</p>
+</div>
+</section>
+
+<!-- INTRO -->
+<section class="section">
+<h2>Handcrafted Travel Packages</h2>
+<p>
+Our expertly designed tour packages combine Zambia’s top destinations with premium services to deliver seamless and unforgettable travel experiences. Whether you're seeking adventure, relaxation, or wildlife encounters, our packages cater to all travel styles.
+</p>
+</section>
+
+<!-- PACKAGES -->
+<section class="section">
+<h2>Featured Packages</h2>
+
+<div class="grid">
+
+<!-- PACKAGE 1 -->
+<div class="card">
+<img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee">
+<div class="card-content">
+<h3>Victoria Falls Luxury Escape (3 Days)</h3>
+<p>
+Experience the power and beauty of Victoria Falls with guided tours, sunset cruises, and a stay in a luxury riverside lodge.
+</p>
+<p class="price">$850 per person</p>
+<button class="btn" onclick="location.href='contact.html'">Book Now</button>
+</div>
+</div>
+
+<!-- PACKAGE 2 -->
+<div class="card">
+<img src="https://images.unsplash.com/photo-1516426122078-c23e76319801">
+<div class="card-content">
+<h3>South Luangwa Safari Adventure (5 Days)</h3>
+<p>
+Explore one of Africa’s best wildlife parks with game drives, walking safaris, and luxury bush camps.
+</p>
+<p class="price">$1,500 per person</p>
+<button class="btn" onclick="location.href='safaris.html'">View Safari</button>
+</div>
+</div>
+
+<!-- PACKAGE 3 -->
+<div class="card">
+<img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e">
+<div class="card-content">
+<h3>Lower Zambezi Luxury Retreat (4 Days)</h3>
+<p>
+Relax in exclusive lodges with river views, canoe safaris, and fishing experiences.
+</p>
+<p class="price">$1,200 per person</p>
+<button class="btn" onclick="location.href='hotels.html'">View Stay</button>
+</div>
+</div>
+
+<!-- PACKAGE 4 -->
+<div class="card">
+<img src="https://images.unsplash.com/photo-1526779259212-939e64788e3c">
+<div class="card-content">
+<h3>Kafue National Park Expedition (6 Days)</h3>
+<p>
+Discover Zambia’s largest park with private safaris, rare wildlife sightings, and remote luxury camps.
+</p>
+<p class="price">$1,800 per person</p>
+<button class="btn" onclick="location.href='contact.html'">Book Now</button>
+</div>
+</div>
+
+</div>
+</section>
+
+<!-- CTA -->
+<section class="section" style="background:black;color:white;">
+<h2>Create Your Custom Package</h2>
+<p>Let us design a personalized luxury journey just for you.</p>
+<button class="btn" onclick="location.href='contact.html'">Contact Our Experts</button>
+</section>
+
+<!-- FOOTER -->
+<footer>
+<p>© 2026 Top Planners Tours & Travel Zambia</p>
+</footer>
+
+</body>
+</html>
